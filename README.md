@@ -111,7 +111,7 @@ The drop countdown targets the next Sunday at 23:59 (if that time has passed, it
 
 The site is fully static, so any static host works.
 
-- **Vercel** — `vercel deploy --prod` from the repo root. `vercel.json` sets the build to `node build.mjs` (copies `public/` to `dist/`), serves `dist/`, enables clean URLs and rewrites non-asset routes to `index.html`.
+- **Vercel** — `vercel deploy --prod` from the repo root. `vercel.json` sets the build to `node build.mjs` (copies `public/` to `dist/`), serves `dist/`, and rewrites every route without a matching file to `index.html` (static files take precedence over rewrites).
 - **Freebuff Sites (Cloudflare Workers)** — `worker.js` serves `public/` through `env.ASSETS` and falls back to `index.html` for client-side routes; `sites.manifest.json` wires it up.
 
 ## License
