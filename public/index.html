@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cinder · Limited streetwear drops from Toronto</title>
+  <meta name="description" content="Cinder makes streetwear in short numbered runs. Twelve pieces a drop, printed by hand in Toronto. No restocks.">
+  <meta name="theme-color" content="#0b0b0c">
+  <meta name="author" content="Mahmoud Atya Kasem">
+  <meta property="og:title" content="Cinder · Limited streetwear drops from Toronto">
+  <meta property="og:description" content="Cinder makes streetwear in short numbered runs. Twelve pieces a drop, printed by hand in Toronto. No restocks.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="/assets/images/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/UnifrakturCook-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/InterTight-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#app" style="position:absolute;left:-9999px;top:0">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <nav class="nav nav-desktop" aria-label="Main">
+      <div class="nav-links">
+        <a href="/shop">Shop</a>
+        <a href="/drops">Drop 07</a>
+        <a href="/lookbook">Lookbook</a>
+      </div>
+      <a class="logo" href="/" aria-label="Cinder — home">Cinder</a>
+      <div class="nav-links">
+        <a href="/about">About</a>
+        <button type="button" class="nav-saved" data-open-saved aria-label="Saved pieces">Saved (<span data-saved-count>0</span>)</button>
+        <a href="/bag" aria-label="Bag">Bag (<span data-bag-count>0</span>)</a>
+      </div>
+    </nav>
+    <nav class="nav nav-mobile" aria-label="Main (mobile)">
+      <a href="/shop">Shop</a>
+      <a class="logo" href="/" aria-label="Cinder — home">Cinder</a>
+      <div class="nav-right">
+        <button type="button" id="menu-toggle" aria-controls="mobile-menu" aria-expanded="false">Menu</button>
+        <a href="/bag" aria-label="Bag">Bag (<span data-bag-count>0</span>)</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true" aria-label="Menu">
+    <div class="mobile-menu-top">
+      <span class="logo" aria-hidden="true">Cinder</span>
+      <button class="mobile-menu-close" type="button">Close</button>
+    </div>
+    <nav class="mobile-menu-links" aria-label="Mobile menu">
+      <a href="/shop">Shop</a>
+      <a href="/drops">Drops</a>
+      <a href="/lookbook">Lookbook</a>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+    </nav>
+    <div class="mobile-menu-foot">
+      <a class="pill pill-solid" href="/shop">Shop the drop</a>
+      <a class="pill pill-outline" href="/bag">Bag (<span data-bag-count>0</span>)</a>
+      <button class="pill pill-outline" type="button" data-open-saved>Saved (<span data-saved-count>0</span>)</button>
+    </div>
+  </div>
+
+  <main id="app"></main>
+
+  <footer class="site-footer" id="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-drop">
+          <p class="footer-label">Drop list</p>
+          <p>One message when a drop opens. Nothing else.</p>
+          <a class="pill pill-solid pill-sm" href="/#drop-list">Join the list</a>
+        </div>
+        <div>
+          <p class="footer-label">Shop</p>
+          <div class="footer-col">
+            <a href="/shop">Drop 07</a>
+            <a href="/drops">Past drops</a>
+            <a href="/size-guide">Size guide</a>
+            <a href="/bag">Bag</a>
+          </div>
+        </div>
+        <div>
+          <p class="footer-label">Info</p>
+          <div class="footer-col">
+            <a href="/about">About</a>
+            <a href="/lookbook">Lookbook</a>
+            <a href="/contact">Contact</a>
+            <a href="/legal">Legal</a>
+          </div>
+        </div>
+        <div>
+          <p class="footer-label">Follow</p>
+          <div class="footer-col">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-word" aria-hidden="true">Cinder</div>
+      <div class="footer-bottom">
+        <span>© 2026 Cinder. Made in Toronto.</span>
+        <span class="credit">Designed &amp; developed by <b>Mahmoud Atya Kasem</b></span>
+        <span class="red">Limited run. No restocks.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="saved-scrim" id="saved-scrim" hidden></div>
+  <aside class="saved-drawer" id="saved-drawer" aria-hidden="true" aria-label="Saved pieces">
+    <div class="saved-head">
+      <span class="saved-title">Saved</span>
+      <button class="saved-close" type="button">Close</button>
+    </div>
+    <div class="saved-body" id="saved-body"></div>
+    <p class="saved-foot">Saved pieces stay on this device.</p>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>
