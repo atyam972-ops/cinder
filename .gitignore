@@ -3,3 +3,6 @@ node_modules/
 site-id.txt
 shots-new/
 .DS_Store
+.vercel
+.env*
+dist/

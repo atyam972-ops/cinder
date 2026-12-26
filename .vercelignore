@@ -3,3 +3,7 @@ worker.js
 sites.manifest.json
 site-id.txt
 README.md
+dist
+shots-new
+.env*
+.vercel

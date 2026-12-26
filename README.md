@@ -79,9 +79,11 @@ Open <http://localhost:3000>. `server.mjs` is a tiny zero-dependency static serv
 │       ├── fonts/          Inter Tight, Instrument Serif, UnifrakturCook (.woff2)
 │       └── images/         Product, lookbook, studio and lifestyle images (.webp/.png)
 ├── server.mjs              Local static server with SPA fallback
+├── build.mjs               Vercel build step: copies public/ to dist/
+├── package.json            Scripts only: dev (node server.mjs) and build
 ├── worker.js               Cloudflare Worker (Freebuff Sites) that serves public/
 ├── sites.manifest.json     Freebuff Sites deploy manifest
-├── vercel.json             Vercel config: clean URLs + SPA rewrites
+├── vercel.json             Vercel config: build, clean URLs + SPA rewrites
 └── README.md
 ```
 
@@ -109,7 +111,7 @@ The drop countdown targets the next Sunday at 23:59 (if that time has passed, it
 
 The site is fully static, so any static host works.
 
-- **Vercel** — `vercel deploy --prod` from the repo root. `vercel.json` sets clean URLs and rewrites non-asset routes to `index.html`, and Vercel serves the files in `public/`.
+- **Vercel** — `vercel deploy --prod` from the repo root. `vercel.json` sets the build to `node build.mjs` (copies `public/` to `dist/`), serves `dist/`, enables clean URLs and rewrites non-asset routes to `index.html`.
 - **Freebuff Sites (Cloudflare Workers)** — `worker.js` serves `public/` through `env.ASSETS` and falls back to `index.html` for client-side routes; `sites.manifest.json` wires it up.
 
 ## License
